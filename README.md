@@ -11,9 +11,9 @@ There were two sequencing runs for the data: (1) Tomales Bay spatial samples and
 Demultiplex data from first sequencing run with separate barcodes files for each lane
 
 Files (<i>Note: only includes files from this repository and does not include output files needed from the previous step i.e., vcf produced from vcftools</i>): 
-* A_anemone_clone_barcodes.txt  
-* B_anemone_clone_barcodes.txt  
-* C_anemone_clone_barcodes.txt
+* A_firstrun_barcodes.txt  
+* B_firstrun_barcodes.txt  
+* C_firstrun_barcodes.txt
 * demultiplex_first_run.sh
   
 ```
@@ -23,9 +23,9 @@ sbatch demultiplex_first_run.sh
 Demultiplex data from second sequencing run with separate barcodes files for each lane
 
 Files:
-* A_biogeog_anemone_barcodes.txt
-* B_biogeog_anemone_barcodes.txt
-* C_biogeog_anemone_barcodes.txt
+* A_secondrun_barcodes.txt
+* B_secondrun_barcodes.txt
+* C_secondrun_barcodes.txt
 * demultiplex_second_run.sh (xxx renamed)
 
 ```
