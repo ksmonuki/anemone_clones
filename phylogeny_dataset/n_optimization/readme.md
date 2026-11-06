@@ -1,0 +1,1 @@
+Code for optimization of the n-parameter (number of mismatches allowed between individuals) for the de novo assembly pipeline in stacks2 (<i>denovo_map.pl</i>). See the main readme document for more details.
