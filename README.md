@@ -69,11 +69,11 @@ bcftools reheader -f catalog.fa.gz populations.snps.vcf > reheaded.vcf
 
 (1) Tomales bay samples
 ```
-bcftools view -S tomales_sample_list.txt reheaded.vcf > tomales.vcf
+bcftools view -S tomales_samplelist.txt reheaded.vcf > tomales.vcf
 ```
 (2) All <i>A. hermaphroditica</i> samples
 ```
-bcftools view -S biogeog_samplelist.txt reheaded.vcf > biogeog.vcf
+bcftools view -S allherm_samplelist.txt reheaded.vcf > biogeog.vcf
 ```
 
 Filter both vcfs
