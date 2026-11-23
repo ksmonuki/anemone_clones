@@ -36,6 +36,8 @@ raxmlHPC -f b -m GTRGAMMA -n output.tre -t RAxML_bestTree* -z RAxML_bootstrap.bo
 
 Link: https://tree.bio.ed.ac.uk/software/figtree/
 
+Saved as "coxIII_rooted"
+
 ### Plot trees in R
 
 ```
