@@ -1,0 +1,4 @@
+#NEXUS
+begin trees;
+	tree tree_1 = [&R] (((A_dowii:0.009385,(A_carneola:1.0E-6,A_michaelseni:1.0E-6):0.003521):0.007644,(((((((Tomales_Bay1:1.0E-6,(((A_hermaphroditica:1.0E-6,Tomales_Bay2:1.0E-6):1.0E-6,Tomales_Bay3:1.0E-6):1.0E-6,Tomales_Bay4:1.0E-6):1.0E-6):1.0E-6,A_atodai:0.01004):0.003136,(A_japonica:1.0E-6,(A_artemisia:1.0E-6,(A_spJG:1.0E-6,A_asiatica:1.0E-6):1.0E-6):1.0E-6):1.0E-6):0.003122,A_kurogane:1.0E-6):0.01021,(A_nigrescens:1.0E-6,A_handi:1.0E-6):0.010009):0.009813,A_balli:1.0E-6):0.009744,(A_midori:0.0031,((A_elegantissima:1.0E-6,A_xanthogrammica:1.0E-6):1.0E-6,A_sola:1.0E-6):0.00318):0.002949):0.006236):0.013443,E_prolifera:0.013443);
+end;
