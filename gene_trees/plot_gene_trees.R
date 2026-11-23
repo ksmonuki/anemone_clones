@@ -32,7 +32,7 @@ coxiii_phylo
 
 ### Load in nexus file from FigTree
 
-its <- read.nexus("/Users/keiramonuki/Documents/Sanford\ Lab/anemones/lab_work/sequencing/its_tree/10.9.26/sym_rooted")
+its <- read.nexus("/Users/keiramonuki/Documents/Sanford\ Lab/anemones/lab_work/sequencing/its_tree/10.9.26/its_rooted")
 
 ### View file
 its
