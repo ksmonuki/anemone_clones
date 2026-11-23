@@ -1,0 +1,4 @@
+#NEXUS
+begin trees;
+	tree tree_1 = [&R] (((B_muscatinei:0.009546,(B_spB5:1.0E-6,((B_minutum:1.0E-6,B_sp_strainMacPC:1.0E-6):1.0E-6,B_sp_isolateBIOA1:1.0E-6):0.004203):0.05019):0.211215,((((S_spAmami6a:0.004441,S_microadriaticum:1.0E-6):1.0E-6,S_cariborum:0.004431):0.017249,(S_sp_cladeA25:0.015013,(S_spA6:0.004708,S_sp_cladeA:1.0E-6):0.034936):0.006485):0.19297,(((P_medusarum:1.0E-6,P_actiniarum:1.0E-6):1.0E-6,S_spAmed:1.0E-6):0.04393,((P_anthopleurum:1.0E-6,S_sp_MedcladeA:1.0E-6):1.0E-6,((TomalesBay1:1.0E-6,TomalesBay2:1.0E-6):1.0E-6,TomalesBay3:1.0E-6):1.0E-6):0.010664):0.091289):0.447582):0.082831,(C_sp_cladeC:0.004413,(C_sp_cladeC:0.004397,(C_sp_cladeC:1.0E-6,(C_sp_strainSstTr26:1.0E-6,C_spC3:1.0E-6):1.0E-6):1.0E-6):1.0E-6):0.082831);
+end;
