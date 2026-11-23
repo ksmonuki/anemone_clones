@@ -32,6 +32,10 @@ raxmlHPC -m GTRGAMMA -b 1 -p 12345 -s coxIII_aligned_merged_clipkit.fa -N 100 -n
 raxmlHPC -f b -m GTRGAMMA -n output.tre -t RAxML_bestTree* -z RAxML_bootstrap.bootstrap_tree.out
 ```
 
+### Visualize and reroot tree in FigTree and export as a NEXUS file
+
+Link: https://tree.bio.ed.ac.uk/software/figtree/
+
 ### Plot trees in R
 
 ```
