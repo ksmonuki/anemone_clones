@@ -26,7 +26,7 @@ Files:
 * A_secondrun_barcodes.txt
 * B_secondrun_barcodes.txt
 * C_secondrun_barcodes.txt
-* demultiplex_second_run.sh (xxx renamed)
+* demultiplex_second_run.sh
 
 ```
 sbatch demultiplex_second_run.sh
@@ -58,8 +58,8 @@ Separate output vcf into two vcfs: (1) with just Tomales Bay samples, and (2) wi
 <i>Note: I needed to add the contig names to the header before I could subset the vcf</i>
 
 Files:
-* tomales_samplelist.txt (xxx renamed)
-* allherm_samplelist.txt (xxx renamed)
+* tomales_samplelist.txt
+* allherm_samplelist.txt 
 
 ```
 module load bcftools
@@ -79,8 +79,8 @@ bcftools view -S allherm_samplelist.txt reheaded.vcf > biogeog.vcf
 Filter both vcfs
 
 Files:
-* vcf_filter_tomales.sh (xxx renamed)
-* vcf_filter_allherm.sh (xxx renamed)
+* vcf_filter_tomales.sh 
+* vcf_filter_allherm.sh 
 
 ```
 sbatch vcf_filter_tomales.sh
