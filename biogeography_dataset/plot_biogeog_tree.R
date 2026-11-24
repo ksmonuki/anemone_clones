@@ -1,8 +1,13 @@
 ### Plot biogeography tree
 
+### Load dependencies
+library(treeio)
+library(ggtree)
+library(ape)
+library(tidytree)
+
 ### Read in NEXUS file from FigTree
 nexus <- read.nexus("/Users/keiramonuki/Documents/Sanford\ Lab/Sanford_Lab/export_figtree")
-
 
 ### View file
 nexus
