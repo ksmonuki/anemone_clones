@@ -96,6 +96,12 @@ vcftools --vcf filtered_subtomales.recode.vcf --relatedness2 --out subtomales_re
 
 vcftools --vcf filtered_biogeog.recode.vcf --relatedness2 --out biogeog_rel2
 ```
+Plot in R after separating files into each population (Tomales Bay, North Island, South Island, Clifton Springs AUS, Chile)
+
+```
+estimate_clonality.R
+```
+
 Heterozygosity
 ```
 vcftools --vcf filtered_subtomales.recode.vcf --het --out heterozygosity
