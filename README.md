@@ -5,7 +5,7 @@ Repository for code used for <i>A. hermaphroditica </i> clonal identification an
 
 ### Gene tree analyses (COXIII and ITS2)
 
-See /gene_trees/ folder for Readme document. 
+See gene_trees/ folder for complete readme document. 
 
 ## Genomic Analyses (ddRAD)
 
