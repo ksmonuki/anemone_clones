@@ -1,6 +1,6 @@
 # Creating gene trees from COXIII and ITS2 sequences
 
-## *Note: example is for COXIII, but can be repeated for ITS2 (change prefix from coxIII to its2)
+## *Note: example is for COXIII, but can be repeated for ITS2 (change prefix from coxIII to its)
 
 ### Run MUSCLE to align sequences
 
