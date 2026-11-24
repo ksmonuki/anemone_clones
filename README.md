@@ -38,7 +38,7 @@ sbatch demultiplex_second_run.sh
 
 Run multiqc to assess sequence quality
 
-Files needed: 
+Files: 
 * multiqc.sh
 
 ```
@@ -173,7 +173,7 @@ Put bootstrapping values onto maximum likelihood tree
 ```
 raxmlHPC -f b -m GTRCAT -n output_bootstrap.tre -t RAxML_bestTree* -z RAxML_bootstrap.bootstrap_tree.out
 ```
-Transfer tree into FigTree to export to NEXUS file (FigTree link: https://tree.bio.ed.ac.uk/software/figtree/) 
+Transfer tree into [FigTree](https://tree.bio.ed.ac.uk/software/figtree/) to export to NEXUS file
 
 Plot NEXUS file in R
 
@@ -245,7 +245,7 @@ Add bootstrapping values to maximum likelihood tree
 raxmlHPC -f b -m GTRCAT -n output.tre -t RAxML_bestTree* -z RAxML_bootstrap.bootstrap.out
 
 ```
-Transfer tree into FigTree to export to NEXUS file (FigTree link: https://tree.bio.ed.ac.uk/software/figtree/) 
+Transfer tree into [FigTree](https://tree.bio.ed.ac.uk/software/figtree/) to export to NEXUS file
 
 Plot NEXUS file in R
 
