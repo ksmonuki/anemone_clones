@@ -1,5 +1,5 @@
 # Introduced Anemone Repository
-Repository for code used for <i>A. hermaphroditica </i> clonal identification and genetic variation across the introduced range in Tomales Bay, USA and endemic range in Chile, Australia, and New Zealand. Manuscript associated with this repository is entitled "Investigating patterns of genetic variation and clonality in a recently introduced sea anemone species"
+Repository for code used for <i>A. hermaphroditica </i> clonal identification and genetic variation across the introduced range in Tomales Bay, USA and native range in Chile, Australia, and New Zealand. Manuscript associated with this repository is entitled "Investigating patterns of genetic variation and clonality in a recently introduced sea anemone species"
 
 ---
 
