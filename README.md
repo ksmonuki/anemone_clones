@@ -3,6 +3,10 @@ Repository for code used for <i>A. hermaphroditica </i> clonal identification an
 
 ---
 
+### Gene tree analyses (COXIII and ITS2)
+
+See /gene_trees/ folder for Readme document. 
+
 ## Genomic Analyses (ddRAD)
 
 There were two sequencing runs for the data: (1) Tomales Bay spatial samples and (2) biogeographic samples. 
