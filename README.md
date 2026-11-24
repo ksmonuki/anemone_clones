@@ -173,6 +173,13 @@ Put bootstrapping values onto maximum likelihood tree
 ```
 raxmlHPC -f b -m GTRCAT -n output_bootstrap.tre -t RAxML_bestTree* -z RAxML_bootstrap.bootstrap_tree.out
 ```
+Transfer tree into FigTree to export to NEXUS file (FigTree link: https://tree.bio.ed.ac.uk/software/figtree/) 
+
+Plot NEXUS file in R
+
+```
+plot_biogeog_tree.R
+```
 
 ## 4. Phylogeny dataset (with <i>A.artemisia</i> as the root)
 
@@ -238,6 +245,14 @@ Add bootstrapping values to maximum likelihood tree
 raxmlHPC -f b -m GTRCAT -n output.tre -t RAxML_bestTree* -z RAxML_bootstrap.bootstrap.out
 
 ```
+Transfer tree into FigTree to export to NEXUS file (FigTree link: https://tree.bio.ed.ac.uk/software/figtree/) 
+
+Plot NEXUS file in R
+
+```
+plot_phylo_tree.R
+```
+
 * unordered list
   + sub-item 1
   + sub-item 2
