@@ -2,7 +2,7 @@
 
 ## *Note: example is for COXIII, but can be repeated for ITS2 (change prefix from coxIII to its)
 
-### Run MUSCLE to align sequences
+### Run [MUSCLE](https://github.com/rcedgar/muscle) to align sequences
 
 ```
 ~/Applications/muscle3.8.31_i86darwin64 -in coxIII_merged_sequences.fasta -out coxIII_aligned_merged.fasta
@@ -32,9 +32,7 @@ raxmlHPC -m GTRGAMMA -b 1 -p 12345 -s coxIII_aligned_merged_clipkit.fa -N 100 -n
 raxmlHPC -f b -m GTRGAMMA -n output.tre -t RAxML_bestTree* -z RAxML_bootstrap.bootstrap_tree.out
 ```
 
-### Visualize and reroot tree in FigTree and export as a NEXUS file
-
-Link: https://tree.bio.ed.ac.uk/software/figtree/
+### Visualize and reroot tree in [FigTree](https://tree.bio.ed.ac.uk/software/figtree/) and export as a NEXUS file
 
 Saved as "coxIII_rooted"
 
