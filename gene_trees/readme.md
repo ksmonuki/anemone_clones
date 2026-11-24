@@ -5,7 +5,7 @@
 ### Run MUSCLE to align sequences
 
 ```
-~/Applications/muscle3.8.31_i86darwin64 -in updated_merged_sequences.fasta -out updated_aligned_merged.fasta
+~/Applications/muscle3.8.31_i86darwin64 -in coxIII_merged_sequences.fasta -out coxIII_aligned_merged.fasta
 ```
 
 ### Trim alignment using ClipKit
